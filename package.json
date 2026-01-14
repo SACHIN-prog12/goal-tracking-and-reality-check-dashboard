@@ -1,0 +1,17 @@
+{
+    "name": "dashboard-app",
+    "version": "1.0.0",
+    "description": "Intent vs Reality Dashboard",
+    "scripts": {
+        "start": "concurrently \"npm run start --prefix server\" \"npm run dev --prefix client\"",
+        "server": "npm run start --prefix server",
+        "client": "npm run dev --prefix client",
+        "install:all": "npm install && npm install --prefix server && npm install --prefix client"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.23",
+        "concurrently": "^8.2.2",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^4.1.18"
+    }
+}
